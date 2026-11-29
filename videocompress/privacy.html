@@ -69,7 +69,7 @@
   <li>無料版では、ホーム画面と圧縮中の画面に広告が表示されます。Pro版では表示されません。</li>
   <li>無料版では、ご自身で選んだときにだけ、動画の広告（リワード広告）が表示されます。最後まで見ると、その動画1本の圧縮1回に限り、Proの機能を使えます。この広告も、同じGoogleのSDKが配信します。</li>
   <li>広告はGoogle（AdMob）が配信します。広告の配信と効果の測定のため、GoogleのSDKがIPアドレス（およびそこから推定されるおおよその地域）、端末とアプリに関する情報、広告の表示やタップの状況などを処理します。詳しくは<a href="https://policies.google.com/technologies/partner-sites">Googleによる情報の利用について</a>をご覧ください。</li>
-  <li>iOS：このアプリは「トラッキング」の許可を求めず、広告識別子（IDFA）を使用しません。</li>
+  <li>iOS：Pro版でない場合に、一度だけ「トラッキング」の許可をお願いします。許可すると、広告のSDKが広告識別子（IDFA）を使ってあなたに合った広告を表示します。許可しない場合は使いません。どちらを選んでもアプリの機能は同じです。許可はあとからiOSの「設定」で変更できます。同意が必要な地域で同意画面に同意しなかった場合は、この許可はお願いしません。</li>
   <li>Android：広告にはGoogleのMobile Ads SDKと、同意の確認のためのUser Messaging Platform SDKを使っています。Googleの説明によると、Mobile Ads SDKは、広告・分析・不正行為の防止のために、次の情報を自動的に収集し共有します：IPアドレス（端末のおおよその位置の推定に使われることがあります）、アプリの起動・タップ・動画の視聴などの操作の情報、アプリとSDKの動作に関する診断情報（起動時間、応答しなくなる頻度、電力の使用量など）、端末やアカウントの識別子（Androidの広告ID、アプリセットID、該当する場合は端末でログインしているアカウントに関連する識別子）。これらはTLSで暗号化して送信されます。このアプリは位置情報の許可を求めません。</li>
   <li>Android：広告IDは、Androidの設定（プライバシー ＞ 広告）でリセットまたは削除できます。</li>
   <li>法令で同意が必要な地域では、Googleの同意画面が表示されることがあります。その地域では、設定の「広告のプライバシー設定」から選択をあとで変更できます。</li>
@@ -78,9 +78,9 @@
 
 <h2>利用状況の統計（Firebase Analytics）</h2>
 <ul>
-  <li>Android：アプリを改善するため、GoogleのFirebase Analytics（Google Analytics for Firebase）を使って、利用状況の統計を集めています。iOS版では、現在この統計は集めていません。</li>
+  <li>アプリを改善するため、iOS版・Android版のどちらも、GoogleのFirebase Analytics（Google Analytics for Firebase）を使って、利用状況の統計を集めています。集める内容は同じです。</li>
   <li>集めるもの：圧縮・トリミング・MP4への変換・速度の変更・逆再生・音声の取り出しを始めた回数とその結果（成功したか失敗したか、失敗の種類）、使った機能と設定の種類（サイズの選び方、形式、選んだ速度、音を逆にしたかどうか、音声を変換し直したかどうか）、どのくらい小さくなったか（%）、動画の長さのおおよその区分、保存した回数、写真を圧縮した回数・枚数・選んだサイズ、Pro版を購入したことと、どの画面から購入したか、Proの案内が表示されたときに選んだ操作（広告を見る・購入・キャンセル）と、広告を最後まで見られたかどうか。</li>
-  <li>Firebaseが自動的に集めるもの：アプリの起動・画面の表示・利用時間などの利用状況、アプリごとに割り当てられる識別子（アプリ インスタンスID）、Androidの広告ID、端末とアプリに関する情報（機種、OSのバージョン、言語、アプリのバージョンなど）、IPアドレスから推定されるおおよその地域、アプリ内購入の情報（商品のID・名前・価格）。</li>
+  <li>Firebaseが自動的に集めるもの：アプリの起動・画面の表示・利用時間などの利用状況、アプリごとに割り当てられる識別子（アプリ インスタンスID）、広告の識別子（Android：広告ID、iOS：「トラッキング」を許可した場合の広告識別子（IDFA））、端末とアプリに関する情報（機種、OSのバージョン、言語、アプリのバージョンなど）、IPアドレスから推定されるおおよその地域、アプリ内購入の情報（商品のID・名前・価格）。</li>
   <li>集めないもの：動画や写真そのもの、ファイル名、ファイルの場所、位置情報（端末の位置も、動画に記録された撮影場所も）。</li>
   <li>用途：どの機能がどのくらい使われているか、どこで失敗しているかを知り、アプリを改善するためです。</li>
   <li>保存期間：14か月です。</li>
@@ -90,14 +90,14 @@
 
 <h2>購入</h2>
 <ul>
-  <li>iOS：Pro版の購入と購入の復元は、Appleのアプリ内課金で行います。支払い情報はAppleが扱い、このアプリが受け取ることはありません。</li>
+  <li>iOS：Pro版の購入と購入の復元は、Appleのアプリ内課金で行います。支払い情報はAppleが扱い、このアプリが受け取ることはありません。Pro版を購入したことは、上記の「利用状況の統計」としてGoogle（Firebase）に送られます。</li>
   <li>Android：Pro版の購入と購入の復元は、Google Playの課金システムで行います。支払い情報はGoogleが扱い、このアプリが受け取ることはありません。このアプリがGoogle Playから受け取るのは、Pro版を購入済みかどうかの情報だけです。このアプリ自身のサーバーはありません。Pro版を購入したことは、上記の「利用状況の統計」としてGoogle（Firebase）に送られます。</li>
 </ul>
 
 <h2>このアプリ自身が集めない情報</h2>
 <ul>
   <li>アカウントの登録はありません。</li>
-  <li>iOS版は、利用状況の分析や解析のためのデータを集めていません（広告のSDKが扱う情報は上記のとおりです）。Android版が集める統計は、上記の「利用状況の統計」のとおりです。</li>
+  <li>利用状況の統計は、上記の「利用状況の統計」のとおり、iOS版・Android版のどちらもFirebase Analyticsで集めています（同意が必要な地域では、同意しない場合は集めません）。広告のSDKが扱う情報も上記のとおりです。それ以外に、このアプリ自身が情報を集めたり、自分のサーバーに送ったりすることはありません。</li>
 </ul>
 
 <h2>お問い合わせ</h2>
@@ -149,7 +149,7 @@
   <li>The free version shows ads on the home screen and on the screen shown while compressing. Pro shows none.</li>
   <li>In the free version a video ad (a rewarded ad) is shown only when you choose to watch one. Watching it to the end lets you use Pro features for one compression of that video. This ad is served by the same Google SDK.</li>
   <li>Ads are served by Google (AdMob). To show ads and measure them, Google’s SDK processes information such as your IP address (and the approximate region derived from it), information about your device and the app, and how ads are shown and tapped. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</li>
-  <li>iOS: the app does not ask for permission to track you and does not use the advertising identifier (IDFA).</li>
+  <li>iOS: without Pro, the app asks once for permission to track. If you allow it, the ad SDK uses the advertising identifier (IDFA) to show ads that suit you; if you do not, it is not used. The app works the same either way. You can change your choice later in iOS’s Settings. Where consent is required and you decline in the consent form, the app does not ask for this permission.</li>
   <li>Android: ads use Google’s Mobile Ads SDK, with Google’s User Messaging Platform SDK for consent. According to Google, the Mobile Ads SDK automatically collects and shares the following for advertising, analytics and fraud prevention: the IP address (which may be used to estimate the device’s general location), user product interactions such as app launches, taps and video views, diagnostic information about how the app and the SDK perform (such as launch time, hang rate and energy use), and device and account identifiers (the Android advertising ID, the app set ID and, where applicable, other identifiers related to accounts signed in on the device). This data is encrypted in transit with TLS. The app does not ask for permission to use your location.</li>
   <li>Android: you can reset or delete the advertising ID in Android’s settings (Privacy &gt; Ads).</li>
   <li>Where the law requires consent, Google’s consent form may be shown. In those regions you can change your choice later in the app’s settings under “Ad privacy settings”.</li>
@@ -158,9 +158,9 @@
 
 <h3>Usage statistics (Firebase Analytics)</h3>
 <ul>
-  <li>Android: to improve the app, it collects usage statistics with Google’s Firebase Analytics (Google Analytics for Firebase). The iOS version does not collect these statistics at present.</li>
+  <li>To improve the app, both the iOS and the Android version collect usage statistics with Google’s Firebase Analytics (Google Analytics for Firebase). What is collected is the same on both.</li>
   <li>What is collected: how often a compression, a trim, a conversion to MP4, a change of speed, a reversal or an extraction of audio is started and how it ends (whether it succeeded or failed, and the kind of failure), which feature and which kind of setting was used (how the size was chosen, the format, the speed that was chosen, whether the sound was reversed too, whether the audio was encoded again), how much smaller the result is (in percent), a rough range for the video’s length, how often a video is saved, how often photos are compressed, how many and at which size, that Pro was bought and from which screen, and, when the offer of Pro is shown, what you chose there (watch an ad, buy, or cancel) and whether the ad was watched to its end.</li>
-  <li>What Firebase collects automatically: usage such as app launches, screens shown and time in use, an identifier assigned to each installation of the app (the app-instance ID), the Android advertising ID, information about the device and the app (such as the model, the OS version, the language and the app’s version), the approximate region derived from the IP address, and in-app purchase information (the product’s ID, name and price).</li>
+  <li>What Firebase collects automatically: usage such as app launches, screens shown and time in use, an identifier assigned to each installation of the app (the app-instance ID), the advertising identifier (on Android the advertising ID; on iOS the IDFA, only if you allowed tracking), information about the device and the app (such as the model, the OS version, the language and the app’s version), the approximate region derived from the IP address, and in-app purchase information (the product’s ID, name and price).</li>
   <li>What is not collected: the videos or photos themselves, file names, file paths, or any location (neither the device’s location nor the recording place stored in a video).</li>
   <li>Purpose: to learn which features are used and how often, and where things fail, in order to improve the app.</li>
   <li>Retention: 14 months.</li>
@@ -170,14 +170,14 @@
 
 <h3>Purchases</h3>
 <ul>
-  <li>iOS: buying and restoring Pro go through Apple’s in-app purchase. Apple handles the payment; the app never receives your payment details.</li>
+  <li>iOS: buying and restoring Pro go through Apple’s in-app purchase. Apple handles the payment; the app never receives your payment details. That Pro was bought is sent to Google (Firebase) as part of the usage statistics described above.</li>
   <li>Android: buying and restoring Pro go through Google Play’s billing system. Google handles the payment; the app never receives your payment details. All the app learns from Google Play is whether Pro has been bought. The app has no server of its own. That Pro was bought is sent to Google (Firebase) as part of the usage statistics described above.</li>
 </ul>
 
 <h3>What the app itself does not collect</h3>
 <ul>
   <li>There is no account to sign up for.</li>
-  <li>The iOS version collects no data for usage analytics (what the ad SDK handles is described above). What the Android version collects is described under “Usage statistics” above.</li>
+  <li>Usage statistics are collected with Firebase Analytics on both iOS and Android, as described under “Usage statistics” above (where consent is required, not if you decline). What the ad SDK handles is described above as well. Beyond that, the app itself collects nothing and sends nothing to a server of its own.</li>
 </ul>
 
 <h3>Contact</h3>
